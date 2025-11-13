@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/output.css">
+    <title>Portafolio</title>
+    <style>
+        @layer utilities {
+            .clip-0 {
+                clip-path: circle(0% at top right);
+                opacity: 0;
+                visibility: hidden;
+            }
+            .clip-full {
+                clip-path: circle(150% at top right);
+                opacity: 1;
+                visibility: visible;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-800 text-white">
+    
+    <div class="w-[90%] mx-auto overflow-hidden max-w-screen-xl">
+
+        <header>
+            <nav class="flex h-20 bg-black items-center justify-between px-4 relative">
+                <a href="#" class="w-1/2 max-w-[200px]">
+                    <img src="./assets/jonas-degener-9GhpxP7pMKw-unsplash.jpg" class="w-full block">
+                </a>
+
+                <!-- Menú para móvil -->
+                <input type="checkbox" id="menu-toggle" class="peer hidden">
+                <label for="menu-toggle" class="w-10 h-10 bg-blue-950 rounded-2xl cursor-pointer z-50 flex items-center justify-center md:hidden">
+                    <!-- Ícono de hamburguesa -->
+                    <div class="space-y-2">
+                        <span class="block w-6 h-0.5 bg-white transition-transform peer-checked:rotate-45 peer-checked:translate-y-1.5"></span>
+                        <span class="block w-6 h-0.5 bg-white opacity-100 peer-checked:opacity-0 transition-opacity"></span>
+                        <span class="block w-6 h-0.5 bg-white transition-transform peer-checked:-rotate-45 peer-checked:-translate-y-1.5"></span>
+                    </div>
+                </label>
+
+                <!-- Menú de navegación -->
+                <ul class="fixed inset-0 bg-blue-950 px-[5%] grid auto-rows-max content-center gap-8 justify-center clip-0 peer-checked:clip-full duration-500 ease-in-out transition-all md:static md:flex md:bg-transparent md:clip-full md:opacity-100 md:visible md:p-0 md:gap-6">
+                    <li>
+                        <a href="#" class="text-white text-2xl md:text-lg hover:text-blue-300 transition-colors">About me</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white text-2xl md:text-lg hover:text-blue-300 transition-colors">Servicios</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white text-2xl md:text-lg hover:text-blue-300 transition-colors">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <section>
+                <figure>
+                    <img src="../../Login responsive/src/assets/YGjapon.png" alt="YG">
+                </figure>
+            </section>
+        </header>
+
+    </div>
+
+</body>
+</html>
